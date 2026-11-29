@@ -1,0 +1,9 @@
+# file: srv/proyecto/codigo/app.py
+# owner: root
+# group: desarrollo
+user::rw-
+group::rwx	#effective:rw-
+group:auditoria:r-x	#effective:r--
+mask::rw-
+other::---
+
