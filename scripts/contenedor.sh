@@ -5,8 +5,9 @@ set -euo pipefail
 sudo docker stop estado-c 2>/dev/null || true
 sudo docker rm estado-c 2>/dev/null || true
 
-# Levantar el contenedor con restricciones
+# Levantar el contenedor con restricciones y autoreinicio
 sudo docker run -d --name estado-c \
+  --restart always \
   --user 65534:65534 \
   --read-only \
   --cap-drop=ALL \
